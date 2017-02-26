@@ -13,4 +13,4 @@ Assuming you've already imported your data from your dive computer, you'll want 
 `gs -q -dNOPAUSE -dBATCH -sDEVICE=pdfwrite -sOutputFile=merged.pdf *.ps`
 
 
-(_Note: I use .ps files instead of .pdf files because I'm hopelessly married to apple and Mac's grof does not support pdf._) 
+(_Note: I use .ps files instead of .pdf files because I'm hopelessly married to Mac and Mac's groff does not support pdf._) 

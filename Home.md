@@ -8,4 +8,4 @@ Assuming you've already imported your data from your dive computer, you'll want 
 3. Run `open *.ps` to view files (optional).
 4. To merge all PostScript files together, I found a great script for quickly & easily [merging ps files](https://gist.github.com/LonnyGomes/8574304), which requires you to first have gs installed. (*Note*: I've adapted the script to use PostScript input files.) `gs -q -dNOPAUSE -dBATCH -sDEVICE=pdfwrite -sOutputFile=merged.pdf *.ps`
 
-After that, you'll have all images in one PDF file.
+After that, you'll have all images in the `merged.pdf` PDF file.

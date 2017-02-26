@@ -1,6 +1,6 @@
 Welcome to the divecmd wiki!
 
-This is how I use divecmd to analyse my dives on a Mac.
+This is how I use divecmd to analyse my dives on Mac OSX Sierra.
 
 Assuming you've already imported your data from your dive computer, you'll want to analyse your dives and figure out how [geng](https://goeastyoungwoman.wordpress.com/2008/07/24/an-innovative-method-for-learning-thai-part-1/) you were that day.
 

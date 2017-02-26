@@ -12,4 +12,5 @@ Assuming you've already imported your data from your dive computer, you'll want 
 4. To merge all Post-Script files together, I found a great script for quickly & easily [merging ps files](https://gist.github.com/LonnyGomes/8574304), which requires you to first have gs installed. (I've adapted the source files with a \*.ps)
 `gs -q -dNOPAUSE -dBATCH -sDEVICE=pdfwrite -sOutputFile=merged.pdf *.ps`
 
-(Note: I use .ps files instead of .pdf files because I'm on a Mac's grof does not support pdf.) 
+
+(_Note: I use .ps files instead of .pdf files because I'm on a Mac's grof does not support pdf._) 
